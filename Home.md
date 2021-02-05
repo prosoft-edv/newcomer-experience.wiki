@@ -1,1 +1,1 @@
-Welcome to the newcomer-experience wiki!
+Welcome to our newcomer experience!
