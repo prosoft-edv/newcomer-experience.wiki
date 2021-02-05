@@ -21,6 +21,8 @@ The list page should meet the following requirements:
 
 In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/b77b4a3cb1ed0a1796d84f95966eff494075221a).
 
+### Further Information
+
 <details>
   <summary>Why should I use ps-table instead of (mat-)table?</summary>
   The ps-table provides built in pagination, filtering, sorting, error handling, a loading indicator and many more features, some of which will be used in later steps. You have to build all of this yourself with the other options.
