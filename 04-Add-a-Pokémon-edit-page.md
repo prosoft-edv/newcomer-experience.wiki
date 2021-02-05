@@ -7,11 +7,12 @@ The edit page should meet the following requirements:
 * Should be accessible under http://localhost:4600/:nameOrId where nameOrId is a route parameter
 * The route should be lazy loaded.
 * The page should display the details of Pokémon using the ps-card, ps-form, ps-form-field and ps-number-input components and maybe some Material compoennts.
-* The following properties should be editable:
+* The following properties should be editable using reactive forms:
 
-| Property name | type   | required | Validators   | hint |
-| ------------- | ------ | -------- | ------------ | ---- |
-| id            | number | X        | min: 1       | -    |
-| name          | string | X        | minLength: 1 | Don't you dare use MissingNo! |
-| height        | number | -        | min: 0.1     | -    |
-| weight        | number | -        | min 0.1      | -    |
+| Property name | control | required | Validators   | hint |
+| ------------- | ------- | -------- | ------------ | ---- |
+| id            | text    | X        | min: 1       | -    |
+| name          | text    | X        | minLength: 1 | Don't you dare use MissingNo! |
+| height        | number  | -        | min: 0.1     | -    |
+| weight        | number  | -        | min 0.1      | -    |
+
