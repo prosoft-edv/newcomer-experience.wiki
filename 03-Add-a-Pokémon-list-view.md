@@ -21,6 +21,8 @@ The list page should meet the following requirements:
 
 In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/b77b4a3cb1ed0a1796d84f95966eff494075221a).
 
+This concludes the creation of the list page. The tutorial continues with [Step 4](04-Add-a-Pokémon-edit-page)
+
 ### Further Information
 
 <details>
@@ -41,4 +43,9 @@ In the end your solution should look similar to our provided example in [this co
 <details>
   <summary>Why do I name my component page?</summary>
   We suggest you name everything 'page' that is directly used in the route definition. Dialogs should be named 'dialog'. All other components are named 'component'. This creates a clear distinction between component types by just reading its name and makes it clear where you can use route information (pages), dialog data (dialogs) or inputs/outputs (components).
+</details>
+
+<details>
+  <summary>Why does the list page need its own module?</summary>
+  If you capsule every component into its own module you can properly separate the imported modules to where they are required. This reduces clustering in modules, increases maintainability and may also benefit tree shaking in combination with lazy loading.
 </details>
