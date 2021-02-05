@@ -26,11 +26,13 @@ The edit page should meet the following requirements:
 
 ### Task 2: height and weight are provided in the wrong magnitude. Fix it!
 
-The two values are provided in decimeters and hectogram. They should be converted to meters and kilogram for editing but must be converted back before saving. The ps-number-inputs should also be adjusted to work with one decimal and steps of 0.1.
+* The two values are provided in decimeters and hectogram. They should be converted to meters and kilogram for editing but must be converted back before saving.
+* The ps-number-inputs should also be adjusted to work with one decimal and steps of 0.1.
 
 ### Task 3: Add a button to the save bar to navigate to a random Pokémon.
 
-A button should be added to the savebar that navigates to the edit view of a random Pokémon. The range of possible ids is 1-899.
+* A button should be added to the savebar that navigates to the edit view of a random Pokémon. The range of possible ids is 1-899.
+* Should be possible to open the random Pokémon in a new tab with the browser-provided methods.
 
 ### Task 4: Add a component displaying the provided sprites
 
@@ -39,4 +41,11 @@ A button should be added to the savebar that navigates to the edit view of a ran
 * Html and css should be defined inline (only to see how it is done).
 * Should have at least one Input to provide the component with the required information
 * Should display the sprites side by side with a text centered above each one indicating which sprite it is.
-* should be placed inside the card on the pokemon-detail.page
+* Should be placed inside the card on the pokemon-detail.page
+
+In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/c04c338e072cde9296bb087bb8f0bfea38967bde).
+
+This concludes the creation of the edit page. The tutorial continues with [Step 5](05-Add-a-delete-dialog)
+
+### Further information
+
