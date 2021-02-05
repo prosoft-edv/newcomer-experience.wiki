@@ -1,3 +1,4 @@
 Welcome to our newcomer experience!
 
-[Step 1: Create an Angular app](01-Create-a-new-Angular-app)
+This wiki provides new employees of our company with a step by step tutorial to make their first steps into our Angular projects.
+The different steps can be found in the menu on the right side of this page.
