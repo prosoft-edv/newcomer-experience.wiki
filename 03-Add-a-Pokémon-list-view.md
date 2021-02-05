@@ -19,3 +19,19 @@ The list page should meet the following requirements:
 * `httpGetPokemonList(...)` from the shared/http folder and the corresponding dtos should be used to load the data.
 * Both 'server' and 'client' mode should be tried. Client is the more fitting solution though as the underlying api does not provide server side filtering/sorting. The datasource with server mode is therefore only configured for learning purposes and will not be used going forward.
 
+In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/b77b4a3cb1ed0a1796d84f95966eff494075221a).
+
+<details>
+  <summary>Why should I use ps-table instead of (mat-)table?</summary>
+  The ps-table provides built in pagination, filtering, sorting, error handling, a loading indicator and many more features, some of which will be used in later steps. You have to build all of this yourself with the other options.
+</details>
+
+<details>
+  <summary>Why should I use ps-card instead of mat-card?</summary>
+  Depends on your solution. ps-card follows our companies current styling guidelines. If your project differs from it you may be better of using mat-card, maybe in combination with ps-header or something else entirely.
+</details>
+
+<details>
+  <summary>Why do I not lazy load the list?</summary>
+  This page is mainly not lazy loaded to show how it is done without it (lazy loading is shown in the next step). Another reason is that the list serves as the landing page and is loaded anyway in most cases. Usually, a bigger project uses a mix of both.
+</details>
