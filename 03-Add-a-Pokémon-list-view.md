@@ -37,3 +37,8 @@ In the end your solution should look similar to our provided example in [this co
   <summary>Why do I not lazy load the list?</summary>
   This page is mainly not lazy loaded to show how it is done without it (lazy loading is shown in the next step). Another reason is that the list serves as the landing page and is loaded anyway in most cases. Usually, a bigger project uses a mix of both.
 </details>
+
+<details>
+  <summary>Why do I name my component page?</summary>
+  We suggest you name everything 'page' that is directly used in the route definition. Dialogs should be named 'dialog'. All other components are named 'component'. This creates a clear distinction between component types by just reading its name and makes it clear where you can use route information (pages), dialog data (dialogs) or inputs/outputs (components).
+</details>
