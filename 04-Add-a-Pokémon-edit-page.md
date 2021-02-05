@@ -1,5 +1,7 @@
 With the list page completed we can now move on to the creation of an edit page.
 
+### Task 1: Create the edit page
+
 The edit page should meet the following requirements:
 * Should be placed in pages/detail folder
 * Should consist of the following files: pokemon-detail.module.ts, pokemon-detail.page.html, pokemon-detail.page.ts and maybe pokemon-detail.page.scss.
@@ -16,3 +18,25 @@ The edit page should meet the following requirements:
 | height        | number  | -        | min: 0.1     | -    |
 | weight        | number  | -        | min 0.1      | -    |
 
+* You can use `DemoFormDataSource` from the shared folder as the datasource for your ps-form.
+* httpGetPokemon(...) from the shared/http folder and the corresponding dtos should be used to load the data.
+* httpSavePokemon(...) from the shared/http folder and the corresponding dtos should be used to save the data. Note that the save function will currently not really save anything and throw an exception if the name is Missingno.
+* The buttons "Cancel" and "Save & close" should navigate to the list page whereas the table columns "Id" and "Name" should be edited so that they become links that navigate to the detail view of the respective Pokémon.
+* The card should have a caption.
+
+### Task 2: height and weight are provided in the wrong magnitude. Fix it!
+
+The two values are provided in decimeters and hectogram. They should be converted to meters and kilogram for editing but must be converted back before saving. The ps-number-inputs should also be adjusted to work with one decimal and steps of 0.1.
+
+### Task 3: Add a button to the save bar to navigate to a random Pokémon.
+
+A button should be added to the savebar that navigates to the edit view of a random Pokémon. The range of possible ids is 1-899.
+
+### Task 4: Add a component displaying the provided sprites
+
+* Should be placed in pages/detail/components folder
+* Should consist of the following files: pokemon-sprites.component.ts.
+* Html and css should be defined inline (only to see how it is done).
+* Should have at least one Input to provide the component with the required information
+* Should display the sprites side by side with a text centered above each one indicating which sprite it is.
+* should be placed inside the card on the pokemon-detail.page
