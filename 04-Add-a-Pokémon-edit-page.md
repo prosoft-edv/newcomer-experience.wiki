@@ -31,7 +31,7 @@ The edit page should meet the following requirements:
 
 ### Task 3: Add a button to the save bar to navigate to a random Pokémon.
 
-* A button should be added to the savebar that navigates to the edit view of a random Pokémon. The range of possible ids is 1-899.
+* A button should be added to the save bar that navigates to the edit view of a random Pokémon. The range of possible ids is 1-899.
 * Should be possible to open the random Pokémon in a new tab with the browser-provided methods.
 
 ### Task 4: Add a component displaying the provided sprites
@@ -49,3 +49,17 @@ This concludes the creation of the edit page. The tutorial continues with [Step 
 
 ### Further information
 
+<details>
+  <summary>Why should I use ps-form?</summary>
+  The ps-form provides built in error handling, form validation handling, a loading/saving indicator, a sticky save bar and some more features.
+</details>
+
+<details>
+  <summary>Why should I use ps-number-input instead of type="number"?</summary>
+  And input with type="number" provides a number value as string. Furthermore, the spinner arrows of type="number" look different depending on the browser you choose. Additionally the ps-number-input provides a maximum number of decimals, a max and a min where it auto corrects invalid values to the nearest valid value.
+</details>
+
+<details>
+  <summary>Why should I use lazy loading?</summary>
+  Lazy loading can lead to a massive decrease of initial load times because it splits the application into bundles and only loads the ones and their dependencies required to show the landing page of the app. Everything else is loaded on demand. Navigating to parts of the app that are not yet loaded are slightly higher. This could be mitigated by preloading those parts in the background.
+</details>
