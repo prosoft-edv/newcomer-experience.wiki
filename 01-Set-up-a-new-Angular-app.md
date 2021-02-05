@@ -27,4 +27,4 @@ You should not use `npm install @angular/material@10.2` as it does not execute i
 
 This should result in the changes provided in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/8dfac7ad598e2fd41a630dc0ad14d03e3441c058)
 
-This completes Step 1. Continue with [Step 2](../02-Add-@prosoft-components-and-other-base-functionality).
+This completes Step 1. Continue with [Step 2](02-Add-@prosoft-components-and-other-base-functionality).
