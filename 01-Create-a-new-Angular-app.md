@@ -4,7 +4,7 @@ If you are completely new to Angular we recommend doing the [Tour of Heroes - Tu
 This project currently starts out on Angular version 10.2. You require angular/cli 10.2 to continue this Step.<br/>
 Therefore, run `npm install -g @angular/cli@10.2` in a console of your choosing.
 
-Task 1: Create a new Angular app called 'newcomer-experience' on Angular version 10.2.X using scss as default style sheet type and strict mode.
+**Task 1:** Create a new Angular app called 'newcomer-experience' on Angular version 10.2.X using scss as default style sheet type and strict mode.
 <details> 
   <summary>Solution Task 1</summary>
   Run `ng new newcomer-experience --strict --style=scss` from a console of your choosing inside your workspace directory.
