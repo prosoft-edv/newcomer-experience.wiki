@@ -16,6 +16,6 @@ You should take a few moments to compare the results of both analyzers against e
 
 If you want to see some changes in the bundling you can change the loading behavior of the list page to lazy loading and take a look at the bundle analyzers again.
 
-You can see the changes we made in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/60929edbfbcf1cec6f5b7edabca52ff8f3ef24e4) 
+You can see the changes we made in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/60929edbfbcf1cec6f5b7edabca52ff8f3ef24e4).
 
 As of now, this is the last step of the tutorial. Please take a moment and have a look at the [conclusion](99-Conclusion).
