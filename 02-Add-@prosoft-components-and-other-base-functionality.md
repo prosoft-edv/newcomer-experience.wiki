@@ -1,4 +1,4 @@
-**--> ATTENTION: This commit changes the port from 4200 to 4600 to not interfere with other projects! <--**
+**&#x1F534; ATTENTION: This commit changes the port from 4200 to 4600 to not interfere with other projects! &#x1F534;**
 
 After setting up a new Angular project in Step 1, this chapter will add [@prosoft/components](https://github.com/prosoft-edv/components), the services required to make them work and other basic functionality required for the upcoming steps such as http functions and dtos.
 
@@ -87,11 +87,37 @@ The datasource requires an options parameter for initialization with the followi
 * `form: FormGroup` is the form which is edited
 * `loadTrigger$?: Observable<TParams>` is an observable that decides when the data needs to be (re-)loaded (e.g. `route.paramsMap`).
 * `loadFn?: (params: TParams | null) => Observable<TData>` is the function to load the form data.
-* `saveFn: (data: TData, params: TParams | null) => Observable<TSaveResponse>` is the function to save the form data
+* `saveFn: (data: TData, params: TParams | null) => Observable<TSaveResponse>` is the function to save the form data.
 * `navigateFn?: (ctx: { close: boolean; save: false } | { close: boolean; save: true; savedData: TData; saveResponse: TSaveResponse; }) => void` allows handling of navigation after clicking the "Save & Close" or "Close" button.
-* `btnConfigFn?: (btns: { save: IPsButton; saveAndClose: IPsButton; cancel: IPsButton; }) => void` allows modification of the three default buttons
+* `btnConfigFn?: (btns: { save: IPsButton; saveAndClose: IPsButton; cancel: IPsButton; }) => void` allows modification of the three default buttons.
 
 ### IPsDialogWrapperDataSource
+Interface for a datasource used by the [ps-dialog-wrapper](https://prosoft-edv.github.io/components/dialog-wrapper).
+
+It provides the following methods/properties:
+* `dialogTitle: string | null` is the text used as the title of the dialog.
+* `buttons: IPsButton[]` are definitions for the buttons shown in the dialog actions.
+* `contentVisible: boolean` is a flag to decide whether the ng-content of the [ps-dialog-wrapper](https://prosoft-edv.github.io/components/dialog-wrapper) is displayed or not.
+* `contentBlocked: boolean` is a flag to decide whether a loading spinner is displayed atop of the content.
+* `exception: IPsException | null` is an exception which is displayed left of the action buttons.
+* `connect(): Observable<void>` is called during the initialization of the [ps-dialog-wrapper](https://prosoft-edv.github.io/components/dialog-wrapper).
+* `disconnect(): void` is called during the destruction of the [ps-dialog-wrapper](https://prosoft-edv.github.io/components/dialog-wrapper).
+
+The provided `DemoDialogWrapperDataSource` automatically blocks the view during load/actions and handles occurring errors. It provides two default buttons for cancel and ok actions. It closes the dialog if the ok actions is successful. It hides the ng-content if there are load errors.
+
+The datasource requires an options parameter for initialization with the following properties:
+* `dialogRef: MatDialogRef<unknown, DemoDialogWrapperDataOut<TDataOut>>` is the MatDialogRef of the dialog.
+* `dialogTitle?: string` is the text used as the title of the dialog.
+* `btnConfigFn?: (btns: { action: IPsButton; cancel: IPsButton; }) => void` allows modification of the two default buttons.
+* `loadFn?: () => Observable<TDataIn>` is the function to load the dialog data.
+* `actionFn: (data: TDataIn | null) => Observable<TDataOut>` is the function executed during the ok action.
+
+### PsExceptionMessageExtractor
+The implementation of this service is optional. It only required if you want to customize the error extraction process. The default implementation can handle errors provided as string or as a JavaScript Error. If you need to support anything else you should consider overriding this.
+
+This requires the following changes/implementations:
+* `extractErrorMessage(error: any): string` is used to convert any type of error into a user friendly message.
+* Add `{ provide: PsExceptionMessageExtractor, useClass: <YOUR_SERVICE_NAME> }` to the providers in your app module to use your implementation of the service.
 
 ### Further information
 
