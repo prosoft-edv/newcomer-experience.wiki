@@ -25,7 +25,15 @@ The SharedModule can be imported in most other modules in your app to reduce imp
 Modules, that are not used by the SharedModule itself but only by the importing modules can just be added to the exports without importing them.
 
 ### PsTableSettingsService
+The implementation of this service is optional. It is only required if you want to allow the user to use settings for the table.
 
+This requires the following changes/implementations:
+
+* `this.settingsEnabled = true;` must be added to the constructor.
+* `getStream(tableId: string, onlySaved: boolean): Observable<IPsTableSetting>` to get the settings for the table with the given id. If onlySaved is true, then only the saved settings should be returned. Otherwise the result can be a combination of saved and default settings.
+* `save(tableId: string, settings: IPsTableSetting): Observable<void>` to save the settings for then table with the given id.
+
+The provided `DemoTableSettingsService` saves the settings in memory, so they are lost on reload. It also changes the default page size to 25. This implementations is just used for demo purposes. It is not recommended to do it this way in production. Possible solutions would be to store the settings in an [IndexedDB](https://developer.mozilla.org/de/docs/Web/API/IndexedDB_API) or in a server side database.
 
 ### BasePsFormService
 --ps-error
