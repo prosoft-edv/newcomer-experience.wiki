@@ -20,7 +20,7 @@ The delete dialog should meet the following requirements:
 
 In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/a8a0179a41f34b88cc9b3e56d5bb6f6ef7d109b8).
 
-This concludes the creation of the delete dialog. As of now, this is the last step of the tutorial. Additional ones may be added in the future.
+This concludes the creation of the delete dialog.  The tutorial continues with [Step 6](06-Updating-Angular).
 
 ### Further information
 
