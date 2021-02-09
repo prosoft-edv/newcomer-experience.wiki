@@ -8,7 +8,7 @@ The edit page should meet the following requirements:
 * The SharedModule can be used just like in the previous step with the same restrictions.
 * Should be accessible under http://localhost:4600/:nameOrId where nameOrId is a route parameter
 * The route should be lazy loaded.
-* The page should display the details of Pokémon using the ps-card, ps-form, ps-form-field and ps-number-input components and maybe some Material compoennts.
+* The page should display the details of Pokémon using the [ps-card](https://prosoft-edv.github.io/components/card), [ps-form](https://prosoft-edv.github.io/components/form), [ps-form-field](https://prosoft-edv.github.io/components/form-field) and [ps-number-input](https://prosoft-edv.github.io/components/number-input) components and maybe some [Material components](https://material.angular.io/).
 * The following properties should be editable using reactive forms:
 
 | Property name | control | required | Validators   | hint |
@@ -18,7 +18,7 @@ The edit page should meet the following requirements:
 | height        | number  | -        | min: 0.1     | -    |
 | weight        | number  | -        | min 0.1      | -    |
 
-* You can use `DemoFormDataSource` from the shared folder as the datasource for your ps-form.
+* You can use `DemoFormDataSource` from the shared folder as the datasource for your [ps-form](https://prosoft-edv.github.io/components/form).
 * httpGetPokemon(...) from the shared/http folder and the corresponding dtos should be used to load the data.
 * httpSavePokemon(...) from the shared/http folder and the corresponding dtos should be used to save the data. Note that the save function will currently not really save anything and throw an exception if the name is Missingno.
 * The buttons "Cancel" and "Save & close" should navigate to the list page whereas the table columns "Id" and "Name" should be edited so that they become links that navigate to the detail view of the respective Pokémon.
@@ -27,7 +27,7 @@ The edit page should meet the following requirements:
 ### Task 2: height and weight are provided in the wrong magnitude. Fix it!
 
 * The two values are provided in decimeters and hectogram. They should be converted to meters and kilogram for editing but must be converted back before saving.
-* The ps-number-inputs should also be adjusted to work with one decimal and steps of 0.1.
+* The [ps-number-inputs](https://prosoft-edv.github.io/components/number-input) should also be adjusted to work with one decimal and steps of 0.1.
 
 ### Task 3: Add a button to the save bar to navigate to a random Pokémon.
 
