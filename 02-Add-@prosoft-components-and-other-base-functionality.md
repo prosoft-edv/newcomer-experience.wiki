@@ -25,7 +25,7 @@ The SharedModule can be imported in most other modules in your app to reduce imp
 Modules, that are not used by the SharedModule itself but only by the importing modules can just be added to the exports without importing them.
 
 ### PsTableSettingsService
-The implementation of this service is optional. It is only required if you want to allow the user to use settings for the table.
+The implementation of this service is optional. It is only required if you want to allow the user to use settings for the [ps-table](https://prosoft-edv.github.io/components/table).
 
 This requires the following changes/implementations:
 
@@ -36,6 +36,16 @@ This requires the following changes/implementations:
 
 The provided `DemoTableSettingsService` saves the settings in memory, so they are lost on reload. It also changes the default page size to 25. This implementations is just used for demo purposes. It is not recommended to do it this way in production. Possible solutions would be to store the settings in an [IndexedDB](https://developer.mozilla.org/de/docs/Web/API/IndexedDB_API) or in a server side database.
 
+### PsIntlService
+This service is required if you want to use [ps-table](https://prosoft-edv.github.io/components/table).
+
+This requires the following changes/implementations:
+* `intlChanged$: Subject<void>` should emit when the label definitions change.
+* `get(intlKey: PsIntlKeys): IPsSavebarIntlTexts | IPsTableIntlTexts` return the label definitions for the provided key.
+* `merge<T extends {}>(intl1: T, overrides: Partial<T>): T` combines the definitions of intl1 with the overrides into a new object. Keeps the values of intl1 where no override value is provided.
+
+[@prosoft/components](https://github.com/prosoft-edv/components) provides a default implementation `PsIntlServiceEn` which is used for this project. You need to implement your own version for other languages or if you need other labels.
+
 ### PsFormService
 This service is required if you want to use [ps-form](https://prosoft-edv.github.io/components/form), [ps-form-field](https://prosoft-edv.github.io/components/form-field) and/or [ps-form-errors](https://prosoft-edv.github.io/components/form-errors).
 
@@ -45,6 +55,7 @@ This requires the following changes/implementations:
 * `getControlErrors(control: FormControl): Observable<IPsFormError[]>` to map control validator errors to IPsFormError used to display them. Used by [ps-form-field](https://prosoft-edv.github.io/components/form-field) to show control specific errors.
 * `getFormErrors(form: FormGroup, includeControls: boolean): Observable<IPsFormError[]>` to map form (and optionally control) validator errors to IPsFormError used to display them. Used by [ps-form](https://prosoft-edv.github.io/components/form) and [ps-form-errors](https://prosoft-edv.github.io/components/form-errors) to show the mapped errors.
 * `getLabel(formControl: FormControl): Observable<string> | null` is used to handle generic label creation. If this returns a string it will be used as the controls label as long as you do not provide one explicitly.
+* Add `{ provide: PsFormService, useClass: <YOUR_SERVICE_NAME> }` to the providers in your app module to use your implementation of the service.
 
 The `BasePsFormService` provides you with a default implementation handling `getControlType`, `getControlErrors` and `getFormErrors` internally.
 
@@ -57,10 +68,30 @@ The provided `DemoFormService` sums up required validation errors as one form er
 To colorize your errors you need to set the css variable `--ps-error` and optionally `-ps-error-contrast`. (e.g. add `--ps-error: red;` to the body style in the `styles.scss`)
 
 ### IPsFormDataSource
+Interface for a datasource used by the [ps-form](https://prosoft-edv.github.io/components/form).
+
+It provides the following methods/properties:
+* `form: FormGroup` is used to extract validation errors.
+* `autocomplete: 'on' | 'off'` is used as value for the html form autocomplete attribute.
+* `buttons: IPsButton[]` are definitions for the buttons shown in the save bar.
+* `contentVisible: boolean` is a flag to decide whether the ng-content of the [ps-form](https://prosoft-edv.github.io/components/form) is displayed or not.
+* `contentBlocked: boolean` is a flag to decide whether a loading spinner is displayed atop of the content.
+* `exception: IPsException | null` is an exception which is displayed in a distinct error card below or instead of the content.
+* `savebarMode: IPsSavebarMode` decides how the save bar relates to the form. Options are 'auto', 'sticky', 'fixed' and 'hide'.
+* `connect(options: IPsFormDataSourceConnectOptions): Observable<void>` is called during the initialization of the [ps-form](https://prosoft-edv.github.io/components/form). The options can be used to scroll to an out of view error.
+* `disconnect(): void` is called during the destruction of the [ps-form](https://prosoft-edv.github.io/components/form).
+
+The provided `DemoFormDataSource` sets autocomplete to 'off' as autocomplete is only useful for form where a user enters his/her personal data. It automatically blocks the view during load/save and handles occurring errors. It additionally disables the form during load and patches it with the loaded data after completion. It provides three default buttons for save, save & close and cancel actions.
+
+The datasource requires an options parameter for initialization with the following properties:
+* `form: FormGroup` is the form which is edited
+* `loadTrigger$?: Observable<TParams>` is an observable that decides when the data needs to be (re-)loaded (e.g. `route.paramsMap`).
+* `loadFn?: (params: TParams | null) => Observable<TData>` is the function to load the form data.
+* `saveFn: (data: TData, params: TParams | null) => Observable<TSaveResponse>` is the function to save the form data
+* `navigateFn?: (ctx: { close: boolean; save: false } | { close: boolean; save: true; savedData: TData; saveResponse: TSaveResponse; }) => void` allows handling of navigation after clicking the "Save & Close" or "Close" button.
+* `btnConfigFn?: (btns: { save: IPsButton; saveAndClose: IPsButton; cancel: IPsButton; }) => void` allows modification of the three default buttons
 
 ### IPsDialogWrapperDataSource
-
-### PsIntlService
 
 ### Further information
 
