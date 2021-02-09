@@ -9,4 +9,4 @@ When you update Angular you can use the opportunity to check for updates of your
 
 After the update the changes should look similar to the ones in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/d510cd599fd9344ed5b639beac5f88e2dbfc805b). Version numbers might slightly differ.
 
-This concludes the update from version 10.2.X to 11.X. As of now, this is the last step of the tutorial. Additional ones may be added in the future.
+This concludes the update from version 10.2.X to 11.X. This tutorial continues with [Step 7](07-A-look-at-webpack-bundle-analyzer-and-source-map-explorer).
