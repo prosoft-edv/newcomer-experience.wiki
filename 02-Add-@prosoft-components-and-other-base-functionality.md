@@ -54,7 +54,7 @@ The `BasePsFormService` provides you with a default implementation handling `get
 
 The provided `DemoFormService` sums up required validation errors as one form error and contains error messages for the Validators provided by Angular.
 
-To colorize your errors you need to set the css variable `--ps-error`. (e.g. add `--ps-error: red;` to the body style in the `styles.scss`)
+To colorize your errors you need to set the css variable `--ps-error` and optionally `-ps-error-contrast`. (e.g. add `--ps-error: red;` to the body style in the `styles.scss`)
 
 ### IPsFormDataSource
 
