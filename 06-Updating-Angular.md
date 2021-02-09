@@ -7,4 +7,6 @@ This command will update the provided packages and their dependencies in the giv
 
 When you update Angular you can use the opportunity to check for updates of your other packages too. Be careful if you update Angular while some of your other packages still do not support the target version. You can use `--force` to go through with the update if you are sure the other packages are compatible even if they are not declared to be.
 
+After the update the changes should look similar to the ones in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/d510cd599fd9344ed5b639beac5f88e2dbfc805b). Version numbers might slightly differ.
+
 This concludes the update from version 10.2.X to 11.X. As of now, this is the last step of the tutorial. Additional ones may be added in the future.
