@@ -37,7 +37,24 @@ This requires the following changes/implementations:
 The provided `DemoTableSettingsService` saves the settings in memory, so they are lost on reload. It also changes the default page size to 25. This implementations is just used for demo purposes. It is not recommended to do it this way in production. Possible solutions would be to store the settings in an [IndexedDB](https://developer.mozilla.org/de/docs/Web/API/IndexedDB_API) or in a server side database.
 
 ### PsFormService
---ps-error
+This service is required if you want to use [ps-form](https://prosoft-edv.github.io/components/form), [ps-form-field](https://prosoft-edv.github.io/components/form-field) and/or [ps-form-errors](https://prosoft-edv.github.io/components/form-errors).
+
+This requires the following changes/implementations:
+* `tryDetectRequired: boolean`: If true, tries to set the required property of inputs depending on the controls validators.
+* `getControlType(control: any): string | null` to get the type of the control (e.g. 'mat-checkbox'). Is used to apply styling to the form-field surrounding the control depending on its type.
+* `getControlErrors(control: FormControl): Observable<IPsFormError[]>` to map control validator errors to IPsFormError used to display them. Used by [ps-form-field](https://prosoft-edv.github.io/components/form-field) to show control specific errors.
+* `getFormErrors(form: FormGroup, includeControls: boolean): Observable<IPsFormError[]>` to map form (and optionally control) validator errors to IPsFormError used to display them. Used by [ps-form](https://prosoft-edv.github.io/components/form) and [ps-form-errors](https://prosoft-edv.github.io/components/form-errors) to show the mapped errors.
+* `getLabel(formControl: FormControl): Observable<string> | null` is used to handle generic label creation. If this returns a string it will be used as the controls label as long as you do not provide one explicitly.
+
+The `BasePsFormService` provides you with a default implementation handling `getControlType`, `getControlErrors` and `getFormErrors` internally.
+
+* It requires you to implement `mapDataToError(errorData: IPsFormErrorData[]): Observable<IPsFormError[]>` to map the gathered form/control validator error information into readable errors.
+* You can also implement `filterErrors(errorData: IPsFormErrorData[], includeControls: boolean, source: 'form' | 'control'): Observable<IPsFormErrorData[]>` to provide a filter for which errors you want to display.
+
+
+The provided `DemoFormService` sums up required validation errors as one form error and contains error messages for the Validators provided by Angular.
+
+To colorize your errors you need to set the css variable `--ps-error`. (e.g. add `--ps-error: red;` to the body style in the `styles.scss`)
 
 ### IPsFormDataSource
 
