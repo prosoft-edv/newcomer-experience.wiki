@@ -123,12 +123,12 @@ This requires the following changes/implementations:
 
 <details>
   <summary>Why should I use ChangeDetectionStrategy.OnPush?</summary>
-  It benefits the performance of change detection because the component only get re-rendered if an input changes or the change detection is triggered from inside the component (by either calling `markForCheck()` or a user event like clicking a button). [This article](https://medium.com/swlh/amazingly-simplified-angular-change-detection-explanation-feef61b85573) provides a good overview over the different strategies.
+  It benefits the performance of change detection because the component only get re-rendered if an input changes or the change detection is triggered from inside the component (by either calling `markForCheck()` or a user event like clicking a button). <a href="https://medium.com/swlh/amazingly-simplified-angular-change-detection-explanation-feef61b85573" rel="noreferrer noopener">This article</a> provides a good overview over the different strategies.
 </details>
 
 <details>
   <summary>Why these RouterModule settings?</summary>
-  paramsInheritanceStrategy: 'always', because it makes route params accessible to all child routes disregarding hierarchies.
-  relativeLinkResolution: 'corrected', because it is the more logical behavior and it became the default behavior with Angular 11.
+  paramsInheritanceStrategy: 'always', because it makes route params accessible to all child routes disregarding hierarchies.<br/>
+  relativeLinkResolution: 'corrected', because it is the more logical behavior and it became the default behavior with Angular 11.<br/>
   scrollPositionRestoration: 'disabled', because it only works when pages do not shift layout after being initially accessed.
 </details>
