@@ -1,6 +1,6 @@
 After the introduction to bundle size analysis we will continue the journey with a look at another one of our components. The [ps-select](https://prosoft-edv.github.io/components/select).
 
-### Task 1: Add a Selectbox for the types of the Pokémon
+### Task 1: Add a PsSelect for the types of the Pokémon
 
 ### Task 2: TODO
 
