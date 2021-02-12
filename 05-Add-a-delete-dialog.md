@@ -18,7 +18,7 @@ The delete dialog should meet the following requirements:
 * Choose a percentage at which the sprite becomes shiny (i.e. 1 in a 100)
 * Check for every Sprite if it is shiny (`https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/<pokemon_id>.png`)
 
-In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/921a6effa3e46e9d3e044c1c9b07294829c7d260).
+In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/c4a860dca0d187649340faea7e99b9dd725a421e).
 
 This concludes the creation of the delete dialog.  The tutorial continues with [Step 6](06-Updating-Angular).
 
