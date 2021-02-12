@@ -68,7 +68,13 @@ The provided `DemoFormService` sums up required validation errors as one form er
 To colorize your errors you need to set the css variable `--ps-error` and optionally `--ps-error-contrast`. (e.g. add `--ps-error: red;` to the body style in the `styles.scss`)
 
 ### PsSelectService
-TODO
+This service is required if you want to use [ps-select](https://prosoft-edv.github.io/components/select).
+
+This requires the following changes/implementations:
+* `createDataSource<T>(dataSource: PsSelectData<T>, control: AbstractControl | null): PsSelectDataSource<T>` allows modification/transformation of the data source provided to the [ps-select](https://prosoft-edv.github.io/components/select) and subsequently to this function as `dataSource` prior to its use. The provided control is only available if you use model or form control binding. It is not available for value binding.
+
+[@prosoft/components](https://github.com/prosoft-edv/components) provides a default implementation `DefaultPsSelectService` which is used for this project. You need to implement your own version if you want to customize or extend the data source creation.
+
 
 ### IPsFormDataSource
 Interface for a datasource used by the [ps-form](https://prosoft-edv.github.io/components/form).
@@ -121,6 +127,9 @@ The implementation of this service is optional. It only required if you want to 
 This requires the following changes/implementations:
 * `extractErrorMessage(error: any): string` is used to convert any type of error into a user friendly message.
 * Add `{ provide: PsExceptionMessageExtractor, useClass: <YOUR_SERVICE_NAME> }` to the providers in your app module to use your implementation of the service.
+
+### Required Packages
+* `ngx-mat-select-search` is a peer dependency of [ps-select](https://prosoft-edv.github.io/components/select). We currently recommend avoiding version 3.1.0 or greater as it creates a breaking change for our control. (As of 12 Feb. 2021)
 
 ### Further information
 
