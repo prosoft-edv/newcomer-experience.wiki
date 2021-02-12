@@ -13,6 +13,7 @@ This project uses the [PokéAPI](https://pokeapi.co/) data.
 | ------------------ | ----------- |
 | httpDeletePokemon  | Returns an error after one second as the PokéAPI does not support delete. |
 | httpGetPokemonList | Returns a list of Pokémon names along with their id and detail URL. |
+| httpGetTypeList    | Returns a list of Pokémon types along with their id and detail URL. |
 | httpGetPokemon     | Returns the details of a single Pokémon |
 | httpSavePokemon    | Returns an error if the name of the Pokémon is MissingNo. Succeeds after 1.5 seconds otherwise. Does not really save anything as the PokéAPI does not support updates. |
 
