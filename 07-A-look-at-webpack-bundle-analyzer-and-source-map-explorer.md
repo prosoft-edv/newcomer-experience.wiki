@@ -16,6 +16,6 @@ You should take a few moments to compare the results of both analyzers against e
 
 If you want to see some changes in the bundling you can change the loading behavior of the list page to lazy loading and take a look at the bundle analyzers again.
 
-You can see the changes we made in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/2042b5ce46e75b1af867cf50ebb0f35e0011d1ef).
+You can see the changes we made in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/670d580df433475ceba23cc240aa3598ec5a77e1).
 
 This rounds up the introduction to bundle size analysis.. This tutorial continues with [Step 8](08-Add-a-ps-select-to-the-edit-page).
