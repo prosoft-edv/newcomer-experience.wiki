@@ -18,4 +18,4 @@ If you want to see some changes in the bundling you can change the loading behav
 
 You can see the changes we made in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/2042b5ce46e75b1af867cf50ebb0f35e0011d1ef).
 
-As of now, this is the last step of the tutorial. Please take a moment and have a look at the [conclusion](99-Conclusion).
+This rounds up the introduction to bundle size analysis.. This tutorial continues with [Step 8](08-Add-a-ps-select-to-the-edit-page).
