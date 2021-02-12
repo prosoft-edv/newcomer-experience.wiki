@@ -19,7 +19,7 @@ The list page should meet the following requirements:
 * `httpGetPokemonList(...)` from the shared/http folder and the corresponding dtos should be used to load the data.
 * Both 'server' and 'client' mode should be tried. Client is the more fitting solution though as the underlying api does not provide server side filtering/sorting. The datasource with server mode is therefore only configured for learning purposes and will not be used going forward.
 
-In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/85d2f10a025a615a77d449e13188af9e110807f5).
+In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/c6860b1a78a8251d79d4ee725fd6358f79d38e92).
 
 This concludes the creation of the list page. The tutorial continues with [Step 4](04-Add-a-Pokémon-edit-page)
 
