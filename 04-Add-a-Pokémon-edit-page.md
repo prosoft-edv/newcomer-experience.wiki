@@ -32,6 +32,7 @@ The edit page should meet the following requirements:
 ### Task 3: Add a button to the save bar to navigate to a random Pokémon.
 
 * A button should be added to the save bar that navigates to the edit view of a random Pokémon. The range of possible ids is 1-899.
+* The random number should not be calculated on every change detection cycle.
 * Should be possible to open the random Pokémon in a new tab with the browser-provided methods.
 
 ### Task 4: Add a component displaying the provided sprites
