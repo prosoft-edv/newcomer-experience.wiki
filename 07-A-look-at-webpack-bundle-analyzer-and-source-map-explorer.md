@@ -1,6 +1,6 @@
 After we updated Angular in the last step we will now take a brief look at two bundle size analysis tools. You generally use those bundle analyzers to see if the tree shaking and lazy loading works as expected. We will take a look at [Webpack Bundle Analyzer](https://github.com/webpack-contrib/webpack-bundle-analyzer) and [source-map-explorer](https://github.com/danvk/source-map-explorer).
 
-Install the packages using `npm install --save-dev webpack-bundle-analyzer source-map-explorer` first. Note that you need to use npm install in this case because you want to add them as dev dependencies.
+Install the packages using `npm install --save-dev webpack-bundle-analyzer source-map-explorer` first. If you chose to continue with the provided solution in [Step 2](02-Add-@prosoft-components-and-other-base-functionality) the required packages have already been installed for you. Note that you need to use npm install in this case because you want to add them as dev dependencies.
 
 To simplify usage in the future we will add some scripts to the package json.
 * `"build:stats": "ng build --prod --source-map --stats-json"` runs a build with production configuration, creates a source map and a stats.json.
