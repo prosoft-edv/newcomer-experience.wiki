@@ -7,6 +7,6 @@ This command will update the provided packages and their dependencies in the giv
 
 When you update Angular you can use the opportunity to check for updates of your other packages too. Be careful if you update Angular while some of your other packages still do not support the target version. You can use `--force` to go through with the update if you are sure the other packages are compatible even if they are not declared to be.
 
-After the update the changes should look similar to the ones in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/2aecb52dd710d3cbe6d115dfda9ade9be2e359cf). Version numbers might slightly differ.
+After the update the changes should look similar to the ones in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/88d9e3bf2ba428da0a263fd0df2c4eeaf58d98da). Version numbers might slightly differ.
 
 This concludes the update from version 10.2.X to 11.X. This tutorial continues with [Step 7](07-A-look-at-webpack-bundle-analyzer-and-source-map-explorer).
