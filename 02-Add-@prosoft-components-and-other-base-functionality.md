@@ -4,6 +4,9 @@ After setting up a new Angular project in Step 1, this chapter will add [@prosof
 
 If you are a beginner with either Angular or @prosoft/components you can check out [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/6dd76c327363d9cbf8d42706478b7c512f13814a) and skip the explanations for what is happening in this step, directly continuing with [Step 3](03-Add-a-Pokémon-list-view). You can come back here later to see how the magic works and even try to implement it yourself.
 
+### Required Packages
+* [ngx-mat-select-search](https://github.com/bithost-gmbh/ngx-mat-select-search) is a peer dependency of [ps-select](https://prosoft-edv.github.io/components/select). We currently recommend avoiding version 3.1.0 or greater as it creates a breaking change for our control. (As of 12 Feb. 2021)
+
 ### HTTP functions and DTOs
 This project uses the [PokéAPI](https://pokeapi.co/) data. 
 | function name      | description |
@@ -127,9 +130,6 @@ The implementation of this service is optional. It only required if you want to 
 This requires the following changes/implementations:
 * `extractErrorMessage(error: any): string` is used to convert any type of error into a user friendly message.
 * Add `{ provide: PsExceptionMessageExtractor, useClass: <YOUR_SERVICE_NAME> }` to the providers in your app module to use your implementation of the service.
-
-### Required Packages
-* `ngx-mat-select-search` is a peer dependency of [ps-select](https://prosoft-edv.github.io/components/select). We currently recommend avoiding version 3.1.0 or greater as it creates a breaking change for our control. (As of 12 Feb. 2021)
 
 ### Further information
 
