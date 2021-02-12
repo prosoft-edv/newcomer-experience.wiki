@@ -43,7 +43,7 @@ The edit page should meet the following requirements:
 * Should display the sprites side by side with a text centered above each one indicating which sprite it is.
 * Should be placed inside the card on the pokemon-detail.page
 
-In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/41acdf6643a204fd9b6a227e6660cd706f0e3bff).
+In the end your solution should look similar to our provided example in [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/f6b8b25fa7bdee775f44f2179cd926e93c862ac4).
 
 This concludes the creation of the edit page. The tutorial continues with [Step 5](05-Add-a-delete-dialog)
 
