@@ -2,7 +2,7 @@
 
 After setting up a new Angular project in Step 1, this chapter will add [@prosoft/components](https://github.com/prosoft-edv/components), the services required to make them work and other basic functionality required for the upcoming steps such as http functions and dtos.
 
-If you are a beginner with either Angular or @prosoft/components you can check out [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/6dd76c327363d9cbf8d42706478b7c512f13814a) and skip the explanations for what is happening in this step, directly continuing with [Step 3](03-Add-a-Pokémon-list-view). You can come back here later to see how the magic works and even try to implement it yourself.
+If you are a beginner with either Angular or @prosoft/components you can check out [this commit](https://github.com/prosoft-edv/newcomer-experience/commit/6dd76c327363d9cbf8d42706478b7c512f13814a) (don't forget to run `npm install` afterwards) and skip the explanations for what is happening in this step, directly continuing with [Step 3](03-Add-a-Pokémon-list-view). You can come back here later to see how the magic works and even try to implement it yourself.
 
 ### Required Packages
 * [ngx-mat-select-search](https://github.com/bithost-gmbh/ngx-mat-select-search) is a peer dependency of [ps-select](https://prosoft-edv.github.io/components/select). We currently recommend avoiding version 3.1.0 or greater as it creates a breaking change for our control. (As of 12 Feb. 2021)
