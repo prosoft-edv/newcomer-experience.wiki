@@ -57,7 +57,7 @@ This concludes the creation of the edit page. The tutorial continues with [Step 
 
 <details>
   <summary>Why should I use ps-number-input instead of type="number"?</summary>
-  And input with type="number" provides a number value as string. Furthermore, the spinner arrows of type="number" look different depending on the browser you choose. Additionally the ps-number-input provides a maximum number of decimals, a max and a min where it auto corrects invalid values to the nearest valid value.
+  An input with type="number" provides a number value as string. Furthermore, the spinner arrows of type="number" look different depending on the browser you choose. Additionally the ps-number-input provides a maximum number of decimals, a max and a min where it auto corrects invalid values to the nearest valid value.
 </details>
 
 <details>
